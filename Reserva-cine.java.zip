@@ -1,0 +1,33 @@
+package tarea12;
+
+/**
+ *
+ * @author Kevin
+ */
+  import java.util.Scanner;
+public class Tarea12 {
+ 
+    /**
+     * @param args the command line arguments
+     */
+    public static void main(String[] args) {
+
+        int[][] asientos = new int[3][4];
+        
+        Scanner scanner = new Scanner(System.in);
+        System.out.print("Ingrese fila (0 a 2): ");
+        int fila = scanner.nextInt();
+        System.out.print("Ingrese columna (0 a 3): ");
+        int columna = scanner.nextInt();
+        asientos[fila][columna] = 1;
+        if (fila >= 0 && fila < 3 && columna >= 0 && columna < 4) {
+         asientos[fila][columna] = 1;}
+        System.out.println("Estado de la sala:");
+        for (int i = 0; i < 3; i++) {
+            for (int j = 0; j < 4; j++) {
+                System.out.print(asientos[i][j] + " ");
+            }
+            System.out.println();
+        }
+        System.out.println("este es un mensaje nuevo");
+    }
